@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../setup_editor/setup_editor.vdproj" Type="Installer" />
+  <Project Path="EditordeTexto.csproj" />
+</Solution>
